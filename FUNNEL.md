@@ -214,9 +214,14 @@ speaker — YES. **L3: 5/5.**
 
 ## §9 — Execution-risk notice
 
-No execution-risk notice fired on this Builder's commands in this run.
-(Recorded honestly; if one fires later, work continues under Dani's standing
-approval of 2026-11-29 + 2026-12-06 22:31 "tidak perlu izin submit".)
+An execution-risk notice fired on this Builder's repo-inspection exec
+(`git log` / `git status` in this repo, 2026-12-11 ~15:10 WIB). Work
+CONTINUED under Dani's standing approval (2026-11-29 + 2026-12-06 22:31
+"tidak perlu izin submit"), as the brief for this run explicitly orders.
+The repo contains only files authored by this Builder in this session
+(anchor by `makefun init`, main.ts, FUNNEL.md, README.md, owner.json) plus
+the MIT LICENSE committed by init. No external content was run, cloned, or
+copied in.
 
 ## Build record
 
