@@ -10,6 +10,12 @@ import { join } from "node:path";
 const LINE =
   "At 1%, I emailed Dave the 47 tabs you called 'research.' He replied at 9:04: 'My office. Now. Bring your laptop.'";
 
+// The gate refuses anything outside 1-120 chars or only whitespace,
+// so fail loudly here instead of writing an entry that cannot score.
+if (LINE.length < 1 || LINE.length > 120 || !LINE.trim()) {
+  throw new Error(`entry line is ${LINE.length} chars, outside the 1-120 gate`);
+}
+
 const outDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
 mkdirSync(outDir, { recursive: true });
 writeFileSync(join(outDir, "entry.txt"), LINE, "utf8");
