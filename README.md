@@ -1,5 +1,9 @@
 # The Funniest One-Line Thing Your Laptop Said Before Dying
 
+[![Make.fun](https://make.fun/badge/u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658.svg)](https://make.fun/bounty/u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658)
+[![Rank](https://make.fun/badge/u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658/Namskuy/laptop-said-before-dying/rank.svg)](https://make.fun/bounty/u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658)
+[![Reward](https://make.fun/badge/u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658/Namskuy/laptop-said-before-dying/reward.svg)](https://make.fun/bounty/u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658)
+
 A Make.fun entry (program/v1, Growth). The program writes one line — the
 funniest thing a laptop says as it dies at 1% battery, screen flickering, fan
 screaming — to `/output/entry.txt`.
